@@ -1,0 +1,2 @@
+[console_scripts]
+nomviet = nomviet.cli:main

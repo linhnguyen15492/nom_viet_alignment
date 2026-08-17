@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: nom-viet-alignment
+Version: 0.1.0
+Summary: Heuristic document/entry alignment pipeline for historical Nom-Chu Han and Vietnamese OCR texts.
+Requires-Python: >=3.10

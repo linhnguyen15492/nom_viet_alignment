@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+reports/*.tsv
+data/normalized/*
+data/structured/*
+data/aligned/*
+data/final/*
+!data/normalized/.gitkeep
+!data/structured/.gitkeep
+!data/aligned/.gitkeep
+!data/final/.gitkeep

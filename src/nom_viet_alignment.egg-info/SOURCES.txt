@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/nom_viet_alignment.egg-info/PKG-INFO
+src/nom_viet_alignment.egg-info/SOURCES.txt
+src/nom_viet_alignment.egg-info/dependency_links.txt
+src/nom_viet_alignment.egg-info/entry_points.txt
+src/nom_viet_alignment.egg-info/top_level.txt
+src/nomviet/__init__.py
+src/nomviet/align.py
+src/nomviet/cli.py
+src/nomviet/models.py
+src/nomviet/normalize.py
+src/nomviet/parse_nom.py
+src/nomviet/parse_viet.py
+src/nomviet/patterns.py
+src/nomviet/report.py
+tests/test_normalize.py
